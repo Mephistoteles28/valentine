@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>for you cal</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ffb6c1, #ff69b4);
+      text-align: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      padding-top: 40px;
+      transition: background 0.8s;
+    }
+
+    .photo {
+      width: 200px;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px white;
+    }
+
+    .heart {
+      font-size: 100px;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 20px;
+      border: none;
+      border-radius: 20px;
+      background: white;
+      color: #ff1493;
+      cursor: pointer;
+      margin: 10px;
+      transition: all 0.3s ease;
+    }
+
+    #yesBtn {
+      transform: scale(1);
+    }
+
+    #message {
+      display: none;
+      font-size: 22px;
+      margin-top: 20px;
+      animation: glow 1s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px white; }
+      to { text-shadow: 0 0 15px pink; }
+    }
+
+    .gif-container {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- FOTO KALIAN -->
+  <img src="us.gif" class="photo">
+
+  <div class="heart">💖</div>
+
+  <h1>Will you be my Valentine calll?</h1>
+  
+  <div class="gif-container" id="gifBox" style="display:none;">
+    <div class="tenor-gif-embed" 
+         data-postid="13725053412610276088" 
+         data-share-method="host" 
+         data-aspect-ratio="1" 
+         data-width="40%">
+      <a href="https://tenor.com/view/happy-cat-gif-13725053412610276088">
+        Happy Cat Sticker
+      </a>
+      from 
+      <a href="https://tenor.com/search/happy+cat-stickers">
+        Happy Cat Stickers
+      </a>
+    </div>
+  </div>
+  <button id="yesBtn" onclick="yes()">YES 💕</button>
+  <button id="noBtn" onclick="no()">No 😢</button>
+
+  <div id="message">
+    💥💥 YAYYYYYYYYY 💥💥  
+    <br><br>
+    Happy Valentine sayanggg, I love you always cal 💗  
+    <br><br>
+    kado nya ntar nyusul ya bebeb pas aku ke bandung :)
+  </div>
+  
+  
+  <div style="display:flex; justify-content:center; margin:20px 0;">
+  <div class="tenor-gif-embed"
+       data-postid="4992428580121117536"
+       data-share-method="host"
+       data-aspect-ratio="1.12245"
+       data-width="40%">
+    <a href="https://tenor.com/view/romantice-cat-gif-4992428580121117536">
+      Romantice Cat Sticker
+    </a>
+    from
+    <a href="https://tenor.com/search/romantice+cat-stickers">
+      Romantice Cat Stickers
+    </a>
+  </div>
+</div>
+
+<script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+
+  <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+  <script>
+    let scale = 1;
+
+    function yes() {
+      document.getElementById("message").style.display = "block";
+      document.body.style.background = "linear-gradient(to bottom, #ff1493, #ff69b4)";
+      document.querySelector(".heart").innerHTML = "🎆💖🎆";
+
+      // Hilangkan tombol setelah YES
+      document.getElementById("yesBtn").style.display = "none";
+      document.getElementById("noBtn").style.display = "none";
+
+      // Munculin GIF heboh
+      document.getElementById("gifBox").style.display = "flex";
+
+      alert("ehehehe happy valentine beb");
+    }
+
+    function no() {
+      scale += 0.3;
+      document.getElementById("yesBtn").style.transform = "scale(" + scale + ")";
+      alert("kok jahat si kamu beb 😢, coba lagi deh beb");
+    }
+  </script>
+
+</body>
+</html>
